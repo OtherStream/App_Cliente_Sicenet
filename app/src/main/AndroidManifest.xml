@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.clientesicenet">
+
+    <!-- Pedir el permiso de la app principal -->
+    <uses-permission android:name="com.example.sicenet_authprofile.READ_DATABASE" />
+
+    <!-- Decirle a Android que vamos a buscar a esta aplicación y su Provider -->
+    <queries>
+        <package android:name="com.example.sicenet_authprofile" />
+        <provider android:authorities="com.example.sicenet_authprofile.provider" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Cliente Sicenet"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ClienteSicenet">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
